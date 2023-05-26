@@ -20,6 +20,8 @@ Design the project introduction page based on the information available in the d
 be available over the GitHub.
 Prepare the Project Report and Presentation of the Assignment 1.
 
-
+### JIRA Sprints
 ![JIRA ](https://github.com/ibtisam148/Chess-Game/blob/main/Screenshot%20(668).png)
+### Codiga Code Review
 ![Codiga Code Review](https://github.com/ibtisam148/Chess-Game/blob/main/Screenshot%20(671).png)
+[CSV file containing commit history](https://github.com/ibtisam148/Chess-Game/blob/main/commit_history.csv)
