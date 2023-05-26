@@ -22,3 +22,4 @@ Prepare the Project Report and Presentation of the Assignment 1.
 
 
 ![JIRA ](https://github.com/ibtisam148/Chess-Game/blob/main/Screenshot%20(668).png)
+![Codiga Code Review](https://github.com/ibtisam148/Chess-Game/blob/main/Screenshot%20(671).png)
